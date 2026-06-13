@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ColorPalets</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1><span class="accent">Color</span>Palets</h1>
+        <p class="subtitle">Visualizador de paletas</p>
+      </div>
+
+      <section class="sidebar-section">
+        <h2>⚡ Generador Rápido</h2>
+        <div class="btn-group">
+          <button class="btn active" data-type="cold">❄ Frías</button>
+          <button class="btn" data-type="warm">🔥 Cálidas</button>
+        </div>
+        <div class="control-group">
+          <label>Colores: <span id="colorCount">5</span></label>
+          <input type="range" id="colorRange" min="2" max="8" value="5">
+        </div>
+        <button class="btn btn-primary" id="generateBtn">🎨 Generar Paleta</button>
+      </section>
+
+      <section class="sidebar-section">
+        <h2>✏ Personalizado</h2>
+        <p class="hint">Pega códigos hex (separados por coma, espacio o salto de línea)</p>
+        <textarea id="hexInput" placeholder="#1CFAFF, #48CAE4, #0077B6, #023E8A" rows="3"></textarea>
+        <button class="btn btn-primary" id="showCustomBtn">👁 Mostrar Colores</button>
+      </section>
+
+      <div class="sidebar-spacer"></div>
+
+      <button class="btn btn-clear" id="clearAllBtn">🗑 Limpiar Todo</button>
+    </aside>
+
+    <main class="main" id="mainContent"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "colorpalets",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "servor src/ index.html 1234 --reload",
+    "deploy": "gh-pages -d src/"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "oxfmt": "^0.54.0",
+    "oxlint": "^1.69.0"
+  }
+}
